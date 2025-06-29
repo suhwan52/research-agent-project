@@ -1,0 +1,28 @@
+# 환경변수 / API 키 (절대 커밋 금지!)
+.env
+.env.local
+*.key
+
+# 생성된 리포트
+reports/
+report_*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Editor / assistant tooling configs
+.claude/
+CLAUDE.md
+.cursor/
+.aider*
+.github/copilot*
